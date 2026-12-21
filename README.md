@@ -1,92 +1,76 @@
-<div align="center">
+# Palo Alto Networks / CyberArk — $25bn Strategic M&A
 
-<!-- Animated Header Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:112240,100:233554&height=170&section=header&text=ByteDance%20%2429.6bn%20Term%20Loan&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Corporate%20Lending%20%26%20Debt%20Financing%20Write-Up&descAlignY=60&descSize=16" width="100%" alt="Animated Header" />
-
-<!-- Animated Typing Effect -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3200&pause=1200&color=1E3A5F&center=true&vCenter=true&width=720&lines=Unsecured+US-Dollar+Syndicated+Term+Loan+%E2%80%94+%2429.6bn;Asia's+Second-Largest+Dollar+Loan+of+2026;Upsized+from+%2420bn+Target+on+%3E%2430bn+Order+Book;68+bps+over+SOFR+%7C+Funding+Overseas+AI+Infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3200&pause=1200&color=58A6FF&vCenter=true&width=720&lines=Cash-and-Stock+Acquisition+%7C+~9%25+Cash+%2F+~91%25+Stock;Adding+Identity+Security+as+a+Third+Core+Platform+Pillar;19.6x+ARR+Valuation+%7C+26%25+Premium+to+Unaffected+VWAP;Announced+July+2025+%7C+Closed+February+2026+(6.5+Months)" alt="Transaction highlights" />
 </a>
 
-<br/>
-
-![Type](https://img.shields.io/badge/Type-Syndicated_Term_Loan-0A192F?style=for-the-badge)
-![Sector](https://img.shields.io/badge/Sector-Technology_%2F_AI-1E3A5F?style=for-the-badge)
-![Size](https://img.shields.io/badge/Facility_Size-%2429.6bn-334E68?style=for-the-badge)
+![Type](https://img.shields.io/badge/Type-Strategic_M%26A-0A192F?style=for-the-badge)
+![Sector](https://img.shields.io/badge/Sector-Cybersecurity-1E3A5F?style=for-the-badge)
+![Value](https://img.shields.io/badge/Equity_Value-~%2425.0bn-334E68?style=for-the-badge)
 ![Author](https://img.shields.io/badge/Author-Ayushi_Pandey-486581?style=for-the-badge)
-
-</div>
 
 ---
 
 ## Executive Summary
 
-Credit and structural analysis of ByteDance's **$29.6bn unsecured US-dollar syndicated term loan**—Asia's second-largest dollar loan of 2026—upsized from a $20bn target on over $30bn of demand to fund overseas AI infrastructure.
+Independent analysis of Palo Alto Networks' **$25bn cash-and-stock acquisition** of CyberArk, positioning privileged access management (PAM) and machine identity as a third core platform pillar alongside network security and Cortex.
 
-
-* **Prepared:** 20 December 2026 | Based solely on public filings, company releases, and press reports[cite: 20]
+* **Full Report:** [View PDF Write-Up](./PaloAlto%20CyberArk%2025B%20Deal%20Writeup.pdf)
+* **Prepared:** 20 December 2026 | Based solely on public filings, company releases, and press reports
 
 ---
 
-## Facility Snapshot
+## Transaction Snapshot
 
 | Metric | Details |
 | :--- | :--- |
-| **Borrower** | ByteDance Ltd. (Private; reported ~$550bn valuation in Feb 2026) |
-| **Facility** | $29.6bn unsecured US-dollar syndicated term loan |
-| **Order Book / Target** | Upsized from $20bn initial target; orders exceeded $30bn |
-| **Tenor** | 3 years with a 2-year extension option (2029–2031 repayment window) |
-| **Pricing** | Opening margin of 68 bps over SOFR (vs. ~85 bps on 2024 loan) |
-| **Coordinators** | Citigroup and JPMorgan |
-| **Lender Syndicate** | 28 banks; 64% ($18.9bn) from 15 state-affiliated Chinese banks |
-| **Use of Proceeds** | General corporate purposes, primarily overseas AI infrastructure[cite: 20, 23] |
+| **Acquirer / Target** | Palo Alto Networks (`PANW`) / CyberArk Software (`CYBR`) |
+| **Announced / Closed** | 30 July 2025 / 11 February 2026 (6.5 months) |
+| **Consideration** | $45.00 cash + 2.2005 PANW shares (~9% cash / ~91% stock) |
+| **Implied Offer Value** | $477.75 per share at PANW's 10-day VWAP of $196.66 |
+| **Premium** | 26% to CyberArk's unaffected 10-day VWAP of $380.17 |
+| **Implied Multiples** | ~19.6x ARR ($1.274bn) / ~18x consensus 2025 revenue (~$1.36bn) |
+| **Implied Funding** | ~$2.3bn cash and ~115mm new PANW shares |
+| **Accretion Guidance** | Immediately accretive to revenue growth & gross margin; FCF/share accretive in FY2028 |
+| **Financial & Legal Advisers** | PANW: J.P. Morgan; Wachtell, Lipton; Arnold & Porter \| CYBR: Qatalyst Partners; Latham & Watkins; Meitar |
 
 ---
 
 ## Key Analytical Sections
 
 <details>
-<summary><strong>1. Pricing & Demand Dynamics</strong></summary>
+<summary><strong>1. Strategic Rationale & Platformisation</strong></summary>
 <br>
 
-- Opening margin tightened by **17 bps** (68 bps vs. 85 bps over SOFR) despite the facility being **2.7x larger** than ByteDance's 2024 $10.8bn loan—saving ~$50mm annually in spread on the 2026 size.
-- Heavy relationship-bank participation: Chinese state-affiliated banks committed $18.9bn (64%), including ICBC ($3.0bn), Bank of China ($2.5bn), and CCB ($1.5bn).[cite: 20, 22]
+- Addresses the surge in machine and AI-agent identities (outnumbering human identities by >80:1) alongside Venafi's certificate and secrets franchise acquired in 2024.
+- Fills the notable identity gap in Palo Alto's platform model while keeping CyberArk available as a standalone product during integration.
 
 </details>
 
 <details>
-<summary><strong>2. Credit Considerations & SOFR Sensitivity</strong></summary>
+<summary><strong>2. Valuation & Exchange Ratio Sensitivity</strong></summary>
 <br>
 
-- **Leverage Framing:** $29.6bn represents roughly **5.4%** of the reported ~$550bn private valuation.
-- **Floating-Rate Interest Cost (Fully Drawn):** Ranges from **$1.09bn/year** (at 3.0% SOFR) to **$1.53bn/year** (at 4.5% SOFR), with every 50 bps SOFR shift moving annual interest cost by ~$148mm.
-- **Information Gap:** As a private company without public audited financials or disclosed loan covenants, external analysis relies on pricing, sizing, and lender behaviour.[cite: 23]
+- Evaluates CyberArk's operating metrics at announcement (47% YoY ARR growth, 61% subscription ARR growth, 15% non-GAAP operating margin, 13% adjusted FCF margin).
+- Models the fixed exchange ratio downside: the 26% headline premium reaches zero if PANW falls 23% to **$152.32** per share.
+- Contextualises the initial market reaction (PANW fell ~5% on talk reports and ~5.6% on announcement—roughly $12bn of market value).
 
 </details>
 
 <details>
-<summary><strong>3. AI Infrastructure Financing Stack</strong></summary>
+<summary><strong>3. Post-Closing Execution (Q1 FY27)</strong></summary>
 <br>
 
-- Analyses ByteDance's dual role as both corporate borrower and major offtaker/tenant for third-party data centres being built across Southeast Asia.
-- Highlights the correlated risk: tenant bank debt and landlord project financing rely on the exact same underlying AI demand assumption.[cite: 24]
+- **Revenue:** $3.44bn (+39% YoY) | **NGS ARR:** $9.73bn (+66% YoY, including acquired ARR).
+- **Cross-Sell Traction:** 100+ net new identity customers from the existing Palo Alto installed base and a record $83mm CyberArk contract signed.
+- **Guidance & Cost:** Full-year FY27 revenue guidance raised to $14.52bn–$14.57bn, while GAAP operating income declined 69% YoY ($96mm vs. $309mm) from intangible amortisation.
 
 </details>
 
 <details>
-<summary><strong>4. Key Risks & Post-Signing Monitoring</strong></summary>
+<summary><strong>4. Key Risks & M&A Takeaways</strong></summary>
 <br>
 
-- **No Collateral:** Unsecured franchise-credit exposure with recovery tied to enterprise value.
-- **Lender Concentration & Policy Risk:** High reliance on Chinese state-affiliated banks and cross-border regulatory sensitivities.
-- **Capex Intensity & Refinancing:** Elevated 2026 AI capital spending alongside a large 2029–2031 maturity wall.[cite: 25]
-
-</details>
-
----
-
-## Repository Contents
-
-```text
-├── ByteDance 29.6B Debt Deal Writeup_2.pdf
-└── README.md
+- **Valuation & Competition:** ~20x ARR leaves limited room for slowing growth against Microsoft and Okta.
+- **Integration & Serial Acquirer Risk:** Managing parallel integrations following Chronosphere ($3.35bn, Jan 2026) and Applied Compute (announced Nov 2026).
+- **Earnings Quality
